@@ -15,6 +15,7 @@ import unittest
 HERE = os.path.dirname(os.path.abspath(__file__))
 # showcase layout: scripts/ and watch/ next to README.md ; private layout: .github/scripts/ and .github/watch/, README in ../depot-showcase
 CANDIDATES = [
+    (os.path.join(HERE, "..", "watch", "cases.json"), os.path.join(HERE, "..", "docs", "at-a-glance.md")),   # the table moved out of the README on 30/11
     (os.path.join(HERE, "..", "watch", "cases.json"), os.path.join(HERE, "..", "README.md")),
     (os.path.join(HERE, "..", "..", ".github", "watch", "cases.json"), os.path.join(HERE, "..", "..", "..", "depot-showcase", "README.md")),
 ]

@@ -92,6 +92,9 @@ def main() -> int:
             return 1
 
     readme_text = readme_path.read_text(encoding="utf-8")
+    glance_path = repo_root / "docs" / "at-a-glance.md"   # the table and its "By severity" sentence live here since 30/11
+    if glance_path.is_file():
+        readme_text += "\n" + glance_path.read_text(encoding="utf-8")
 
     try:
         counts = parse_readme(readme_text)
