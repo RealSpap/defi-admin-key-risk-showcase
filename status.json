@@ -1,11 +1,11 @@
 {
- "run_utc": "2026-11-29T07:40:29Z",
+ "run_utc": "2026-11-30T01:26:30Z",
  "baseline_established": false,
  "chain_heads": {
-  "ethereum": 26519477,
-  "arbitrum": 528497190,
-  "base": 63738272,
-  "berachain": 29461656
+  "ethereum": 26524789,
+  "arbitrum": 528708715,
+  "base": 64058078,
+  "berachain": 29493636
  },
  "cases": 31,
  "checks": 78,
